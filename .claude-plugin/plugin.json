@@ -1,0 +1,18 @@
+{
+  "name": "subagent-picker",
+  "version": "0.1.0",
+  "description": "Picks a model and effort for each Claude Code subagent, and learns from your own jobs",
+  "author": {
+    "name": "Arnav Garg"
+  },
+  "repository": "https://github.com/arnavgarg233/subagent-picker",
+  "license": "MIT",
+  "userConfig": {
+    "grade": {
+      "type": "boolean",
+      "title": "Learn from mistakes",
+      "default": false,
+      "description": "Once a day, Claude reads short excerpts of finished subagent jobs to judge which went wrong. Uses a little of your Claude usage. Off: it learns cost and time only."
+    }
+  }
+}

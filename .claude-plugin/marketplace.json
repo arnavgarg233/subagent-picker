@@ -1,0 +1,14 @@
+{
+  "name": "arnavgarg",
+  "description": "Claude Code plugins by Arnav Garg",
+  "owner": {
+    "name": "Arnav Garg"
+  },
+  "plugins": [
+    {
+      "name": "subagent-picker",
+      "source": "./",
+      "description": "Picks a model and effort for each Claude Code subagent, and learns from your own jobs"
+    }
+  ]
+}
